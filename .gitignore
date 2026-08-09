@@ -37,3 +37,4 @@ __pycache__/
 
 # Build
 build/
+.vercel
